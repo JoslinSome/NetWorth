@@ -203,7 +203,7 @@ export default function Home() {
             </div>
             <span className="text-lg font-semibold tracking-tight">Networth</span>
           </a>
-          <div className="hidden items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-400 md:flex">
+          <div className="hidden flex-1 items-center justify-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-400 md:flex">
             <a href="#features" className="transition-colors hover:text-foreground">
               Features
             </a>
@@ -214,12 +214,20 @@ export default function Home() {
               Integrations
             </a>
           </div>
-          <a
-            href="#waitlist"
-            className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-medium text-white transition-all hover:scale-105 hover:bg-emerald-700 active:scale-95"
-          >
-            Get early access
-          </a>
+          <div className="flex items-center gap-2">
+            <a
+              href="#waitlist"
+              className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-medium text-white transition-all hover:scale-105 hover:bg-emerald-700 active:scale-95"
+            >
+              Login
+            </a>
+            <button
+              type="button"
+              className="rounded-full border border-emerald-600 bg-white px-4 py-2 text-sm font-medium text-emerald-600 transition-all hover:scale-105 hover:bg-emerald-50 active:scale-95"
+            >
+              Sign up
+            </button>
+          </div>
         </nav>
       </header>
 
